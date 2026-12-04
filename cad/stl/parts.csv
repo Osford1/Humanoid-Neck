@@ -1,0 +1,26 @@
+stl_file,component,body,volume_cm3,size_x_mm,size_y_mm,size_z_mm
+Gear_3_(1).stl,Gear 3 (1),Gear 3,116.25,80.0,80.0,44.0
+dynamixel_connecting_gear_2.stl,dynamixel connecting gear 2,dynamixel connecting gear 2,7.01,44.0,44.0,13.0
+Wall_1__Wall_1_(1).stl,Wall 1,Wall 1 (1),67.61,90.0,10.0,140.0
+Wall_1__Wall_1_(1)_(1).stl,Wall 1,Wall 1 (1) (1),12.90,50.5,39.6,9.3
+Wall_cap_1.stl,Wall cap 1,Wall cap 1,3.87,90.0,2.0,90.0
+connector_pole.stl,connector pole,connector pole,8.77,24.9,18.0,24.9
+Nod_connector.stl,Nod connector,Nod connector,19.06,38.0,38.0,43.0
+Gear_3.stl,Gear 3,Gear 3,60.32,80.0,80.0,22.0
+Spur_Gear_(25_teeth)__Body1.stl,Spur Gear (25 teeth),Body1,9.71,53.9,54.0,5.0
+Spur_Gear_(25_teeth)__Body2.stl,Spur Gear (25 teeth),Body2,1.21,26.9,27.0,2.5
+Spur_Gear_(25_teeth)__Body3.stl,Spur Gear (25 teeth),Body3,10.18,46.9,47.0,9.5
+Spur_Gear_(40_teeth).stl,Spur Gear (40 teeth),Body1,24.99,84.0,84.0,5.0
+neck_differential__Body1.stl,neck_differential,Body1,3.12,42.0,42.0,2.5
+neck_differential__Body3.stl,neck_differential,Body3,0.01,5.0,2.9,1.5
+neck_differential__Body5.stl,neck_differential,Body5,0.77,22.0,22.0,2.5
+neck_differential__Holder.stl,neck_differential,Holder,1612.01,5248.8,119.8,47.0
+neck_differential__Body14.stl,neck_differential,Body14,147.33,124.0,104.0,85.0
+Wall_1_(1).stl,Wall 1 (1),Wall 1 (1),79.81,90.0,49.6,140.0
+Spur_Gear_(20_teeth).stl,Spur Gear (20 teeth),Body1,6.18,44.0,44.0,5.0
+Wall_1_(2)__Wall_1_(1).stl,Wall 1 (2),Wall 1 (1),67.61,90.0,10.0,140.0
+Wall_1_(2)__Wall_1_(1)_(1).stl,Wall 1 (2),Wall 1 (1) (1),12.90,50.5,39.6,9.3
+Gear_3_(1)_(1).stl,Gear 3 (1) (1),Gear 3,116.25,80.0,80.0,44.0
+Spur_Gear_(23_teeth)__Body1.stl,Spur Gear (23 teeth),Body1,8.20,49.9,50.0,5.0
+Spur_Gear_(23_teeth)__Body2.stl,Spur Gear (23 teeth),Body2,1.03,24.9,25.0,2.5
+Spur_Gear_(23_teeth)__Body3.stl,Spur Gear (23 teeth),Body3,6.97,41.1,41.1,8.5
