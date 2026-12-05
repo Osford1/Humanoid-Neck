@@ -1,4 +1,4 @@
-''' Two motors to control the pitch and yaw of the motor
+''' Two motors to control the pitch and yaw of the head
 If you look from the top, if motors spin away or towards each other
 the head nods.
 If they spin in the same direction, the head spins
@@ -69,7 +69,7 @@ packetHandler = PacketHandler(PROTOCOL_VERSION)
 
 # Group object
 # I want to write to register GOAL_POSITION_ADDRESS 
-group = GroupSyncWrite(portHandler, packetHandler, GOAL_POSITION_ADDRESS, 4)        # data size is 4 bits in Protocol 2.0
+group = GroupSyncWrite(portHandler, packetHandler, GOAL_POSITION_ADDRESS, 4)        # data size is 4 bytes in Protocol 2.0
 
 # configure the motors
 
@@ -109,7 +109,7 @@ packetHandler.write1ByteTxRx(portHandler, DXL_ID_2, TORQUE_ENABLE_ADDRESS, TORQU
 
 # establish "center from current positions"
 # (This makes yaw = 0, pitch = 0 mean "hold current pose")
-# note that yaw is spining, pitch is noding 
+# note that yaw is spinning, pitch is nodding 
 
 center1 = init.read_current_position(packetHandler, portHandler, DXL_ID_1, PRESENT_POSITION_ADDRESS)
 center2 = init.read_current_position(packetHandler, portHandler, DXL_ID_2, PRESENT_POSITION_ADDRESS)

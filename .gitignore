@@ -1,7 +1,38 @@
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
 *.log
-.DS_Store
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.o
+*.elf
+*.hex
+*.bin
+
+# MATLAB
+*.asv
+*.mex*
+slprj/
+
+# CAD caches and backups (Fusion, SolidWorks, FreeCAD, KiCad)
+*.f3d.bak
+~$*
+*.SLDPRT.bak
+*.FCStd1
+*-backups/
+*.kicad_prl
+fp-info-cache
+
+# Editors and OS junk
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
