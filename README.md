@@ -31,6 +31,18 @@ head twitch between the two commands.
 **Draw the sign convention on the bench before you command anything.** The mapping above is what the
 mechanism does with the current gear train; if you flip a motor's direction, yaw and pitch swap.
 
+## CAD
+
+![Neck differential, CAD](docs/images/neck-differential-cad.png)
+
+| File | What it is |
+| --- | --- |
+| `cad/neck-differential.step` | Full neck assembly, including the two servos for fit |
+| `cad/stl/` | Printed parts; sizes in `cad/stl/parts.csv` |
+| `cad/BOM.md` | Printed and bought parts (draft: items marked CHECK still to confirm) |
+
+Exported from Fusion; units are millimetres. The mechanism is the MSP team's design (see Credits).
+
 ## Hardware
 
 | Item | What I used |
