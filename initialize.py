@@ -1,5 +1,5 @@
 # Function to set up motor before getting user input and moving 
-# openning the port and setting baudrate not included here
+# opening the port and setting baudrate not included here
 from dynamixel_sdk import*
 
 # function to enable torque with error detection 
@@ -71,7 +71,7 @@ def setAccelerationProfile(packetHandler, portHandler, DXL_ID, PROFILE_ACCELERAT
         print(packetHandler.getRxPacketError(dxl_error))
 
 def setVelocityProfile(packetHandler, portHandler, DXL_ID, PROFILE_VELOCITY_ADDRESS, PROFILE_VELOCITY):
-    # veloctiy 
+    # velocity 
     dxl_communication_result, dxl_error = packetHandler.write4ByteTxRx(portHandler, DXL_ID, PROFILE_VELOCITY_ADDRESS, PROFILE_VELOCITY)
     if dxl_communication_result != COMM_SUCCESS:
         print(packetHandler.getTxRxResult(dxl_communication_result))
@@ -130,7 +130,7 @@ def extended_position_control(packetHandler, portHandler, DXL_ID, PRESENT_POSITI
                 # desired motor angle for this plate angle 
                 motor_angle_desired_deg = plate_angle_deg * GEAR_RATIO
 
-                # find an integer k such that motor_angle_des + k * MOTOR_PERDIOD_DEG is closest to motor_angle_cur_deg
+                # find an integer k such that motor_angle_des + k * MOTOR_PERIOD_DEG is closest to motor_angle_cur_deg
                 k = round((motor_angle_current_deg - motor_angle_desired_deg)/ MOTOR_PERIOD_DEG)
                 
                 motor_angle_target = motor_angle_desired_deg + k * MOTOR_PERIOD_DEG
@@ -159,7 +159,7 @@ def extended_position_control(packetHandler, portHandler, DXL_ID, PRESENT_POSITI
         elif dxl_error != 0:
             print("%s" % packetHandler.getRxPacketError(dxl_error))
 
-        # raed the current position from the dynamixel 
+        # read the current position from the dynamixel 
         while True:
             present_position, dxl_communication_result, dxl_error = packetHandler.read4ByteTxRx(portHandler, DXL_ID, PRESENT_POSITION_ADDRESS)
         
@@ -183,7 +183,7 @@ def _u32_to_le_bytes(val: int):
         DXL_HIBYTE(DXL_HIWORD(val))
     ]
 
-# Function to safely read the current positon of the motor
+# Function to safely read the current position of the motor
 def read_current_position(packetHandler, portHandler, dxl_id, PRESENT_POSITION_ADDRESS):
     pos, comm, err = packetHandler.read4ByteTxRx(portHandler, dxl_id, PRESENT_POSITION_ADDRESS)
     if comm != COMM_SUCCESS:
