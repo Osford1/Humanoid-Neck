@@ -114,8 +114,25 @@ Worked on the bench with both servos and the head mechanism. Not tested on the a
 motion smoothing, no limits check — commanding a large yaw from an extreme pose will drive a servo into
 its mechanical stop. Add soft limits before this runs unattended.
 
-<!-- TODO(owner): the README has no photo of the mechanism. Add one photo of the assembled head (servos,
-gears and U2D2 visible) to docs/screenshots/, then reference it here. -->
+## Pictures
+
+All from slide 12, *Humanoid Head Mechanism*.
+
+![Neck mechanism, assembled](docs/images/neck-mechanism-assembled.jpg)
+*Built mechanism on the bench: red-printed head shell on the blue base, servos and wiring visible.*
+
+![Neck mechanism, CAD](docs/images/neck-mechanism-cad.png)
+*The mechanism as modelled: boxy base, top plate, two side gear housings and the motor at the bottom.*
+
+![Neck mechanism, section](docs/images/neck-mechanism-section.png)
+*Section through the same assembly: motors, gearing and the central housing.*
+
+![Neck mechanism, top view](docs/images/neck-mechanism-top-view.png)
+*Top view with the cover plate on.*
+
+![Neck mechanism moving](docs/images/neck-mechanism.gif)
+*Bench clip of the mechanism.*
+[video: neck-mechanism.mp4](docs/videos/neck-mechanism.mp4)
 
 ## Files
 
